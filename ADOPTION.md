@@ -1,4 +1,4 @@
-# Adopting AGPLNC 1.0 Draft 2
+# Adopting AGPLNC 1.0 Draft 3
 
 Read the [full draft](LICENSE) and get legal advice for your project
 before changing its license. This guide illustrates the terms. It
@@ -19,9 +19,9 @@ particular model, dataset or jurisdiction.
 4. Provide matching source. Build from the recipient's download in a clean
    environment and check that the instructions identify all dependencies.
    Repeat the download check after each deployment.
-5. Preserve earlier grants. A [Draft 1](versions/1.0-draft.1/LICENSE)
-   project needs authority to license the relevant work under Draft 2.
-   Changing the version label alone cannot grant that authority.
+5. Preserve earlier grants. Moving from [Draft 1](versions/1.0-draft.1/LICENSE)
+   or [Draft 2](versions/1.0-draft.2/LICENSE) requires authority to license
+   the relevant work under Draft 3. Changing a label cannot grant it.
 
 ## Example project notice
 
@@ -29,10 +29,10 @@ Replace the placeholders and adjust the scope to match your repository.
 
 ```text
 Copyright (c) <year> <project copyright holder>
-SPDX-License-Identifier: LicenseRef-AGPLNC-1.0-draft.2
+SPDX-License-Identifier: LicenseRef-AGPLNC-1.0-draft.3
 
 The original software in src/ at revision <commit> is licensed under
-AGPLNC 1.0 Draft 2. See LICENSE for the complete terms.
+AGPLNC 1.0 Draft 3. See LICENSE for the complete terms.
 See THIRD-PARTY.md for separately licensed components and assets.
 Corresponding Source: <stable URL for this exact revision>
 ```
@@ -42,12 +42,21 @@ accept custom identifiers. Do not label the project AGPL-3.0-or-later.
 
 ## Distributing a build or running a server
 
-**A paid download.** If you sell a binary, include the draft, notices
-and a dated summary of material changes. Ship matching source or give
-recipients a free download link. If you plan to retire the link and cannot
-contact anonymous recipients, bundle the source from the beginning.
-Section 3 requires supplying it to eligible recipients who relied on the
-link before access ends.
+**A paid or anonymous download.** Include the draft, notices and a
+dated summary of material changes. Bundling matching source with every
+copy satisfies the source requirement in Section 3 without a continuing
+download obligation.
+If you provide only a link, keep it working for as long as you offer
+that version without source and for the following retention period.
+
+Suppose the last anonymous download was on 5 March 2027 and you removed
+the listing on 10 March 2027. Keep the source available until at least
+10 March 2030. If you also send a final binary without bundled source
+on 15 March 2027, the three years run to 15 March 2030 instead. A stable
+link to a release archive works without collecting names or emails.
+After withdrawal you can close the link early if you have delivered
+matching source to every eligible recipient who received a copy without
+it. Merely announcing that a link will close is insufficient.
 
 **A modified game server.** A contractor changes a mod's scoring logic.
 The operator opens the server to paying players. Under Section 4, a
@@ -56,7 +65,23 @@ the modified mod, build scripts and dependency instructions for free.
 During a rolling update, players on builds A and B each need the source
 matching their build. A generic upstream homepage is insufficient. Replace
 credentials and player records with documented placeholders. Unrelated
-server plugins stay outside the offer.
+server plugins stay outside the offer. Hosting alone does not trigger
+the three-year rule for distributed copies.
+
+**A broken source link.** A working download fails on Friday at 18:00 UTC.
+Section 8(d) lets you keep the server running during repairs. Start
+promptly when you discover or reasonably should discover the problem.
+The deadline is Monday at 18:00 UTC, even if you first learn of the
+failure on Saturday. A working mirror reachable through the usual source
+command can restore access. If the outage lasted six hours, extend the
+offer by six hours. For a build retired during the outage, count those
+six hours from restoration.
+
+If access is still down at the deadline, Section 8(b) applies from then.
+Stop ordinary distribution and operation under this grant until your
+permissions resume. The 30-day cure rule does not authorize continuing
+service. A first release with a missing link or the wrong source never
+qualifies for the outage exception.
 
 **An excluded user joins.** Keep the same source command available.
 Sections 4 and 7(d) allow the common download without checking each
@@ -69,10 +94,12 @@ exception and is prohibited under Section 7(c) absent other permission.
 1. Establish the training or commissioning link in Section 5. Public
    third-party material can enter through a base model or synthetic data.
    The group need not have trained on your particular project.
-2. Check each possible trigger. Compare access policies and evidence
-   for the same period. A single failed request does not demonstrate a
-   research restriction. For selective access, compare the tasks users
-   can complete, reliability, available tools and practical limits.
+2. Test the two practices separately. Section 5(a) asks whether lawful
+   research is restricted for the public while an internal or privileged
+   model is free of the restriction. A single failed request is
+   insufficient. Section 5(b) requires selective external access,
+   frontier performance and a lack of substantially equivalent public
+   capabilities. Compare what users can do, including practical limits.
 3. Check Section 6. For example, a public paid tier with an objective
    capacity queue alone does not establish selective access. A qualifying
    non-commercial preview has one 90-day window per model family.
@@ -80,6 +107,26 @@ exception and is prohibited under Section 7(c) absent other permission.
    working independently on a personal project and a cloud host serving
    unrelated customers do not inherit the exclusion through that work.
    An allegation alone cannot establish exclusion.
+
+### Comparing a restricted model
+
+For Section 5(b), identify the leading general-purpose systems available
+on Public Terms during the period in question. Record versions, dates,
+tasks, metrics, tools, settings, budgets, uncertainty and contrary results.
+Two routes can establish frontier performance.
+
+- The restricted system matches or exceeds the best documented public
+  results within measurement uncertainty in at least two distinct task
+  classes. Two variations of the same coding test count as one class.
+- The restricted system materially exceeds the best documented public
+  alternative in the withheld capability beyond ordinary test variation.
+  A small lead within the margin of error cannot establish this route.
+
+An invitation proves little about performance. If the model is private,
+an evaluator with access can supply an auditable comparison on the same
+criteria. Without adequate evidence, record the performance question as
+unresolved. Check Section 5(a) separately. Neither a frontier finding
+alone nor a public accusation establishes exclusion.
 
 ## Handling data and AI tools
 
@@ -100,13 +147,23 @@ weights. Releasing unrestricted weights under Section 6 is one possible
 way to remove an exclusion trigger.
 
 **Using an assistant.** An independent developer can send a function for
-an explanation under Section 7(e), even to an excluded provider. Check
-that the service limits processing to the session, deletes session copies
-and keeps only legally required security and abuse logs for the required
-period. A provider that retains prompts for product evaluation cannot rely
-on that exception. If the provider secretly violates compliant terms and
-settings, Section 7(e) protects a user who relied on them in good faith.
-Once aware, the user cannot rely on that protection for further transfers.
+an explanation under Section 7(e), even to an excluded provider. Suppose
+the developer first submits code at 09:00 and asks a follow-up at 10:30.
+Without another substantive user instruction, the session ends at 12:30.
+A background retry at noon changes nothing. Closing the session at 11:00
+ends it immediately. Even with continuous user instructions, the session
+must end by 09:00 the next day. All times in this example are UTC.
+
+Check the provider's terms and settings before uploading code. The
+exception requires deletion of session copies, including chat history,
+caches and backups, at session end. Only legally required security and
+abuse logs may remain for the required period. To resume, the user must
+direct a fresh submission. The provider cannot reload a saved copy or
+retain prompts for product evaluation under this exception.
+
+If the provider secretly violates compliant terms and settings, Section
+7(e) protects a user who relied on them in good faith. That protection
+ends for further transfers once the user knows of the ongoing conduct.
 
 For online material, review how your host communicates mining reservations
 in machine-readable form under [Article 4(3) of Directive (EU) 2019/790](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32019L0790).

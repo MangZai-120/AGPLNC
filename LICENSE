@@ -1,6 +1,6 @@
-AGPLNC 1.0 Draft 2
+AGPLNC 1.0 Draft 3
 Network Source Sharing and No Capture License
-SPDX-License-Identifier: LicenseRef-AGPLNC-1.0-draft.2
+SPDX-License-Identifier: LicenseRef-AGPLNC-1.0-draft.3
 
 License text copyright (c) 2026 Jack “Pilot” Cooper
 
@@ -59,11 +59,21 @@ entire covered version under this same draft. Eligible recipients get
 their rights directly from the rights holders. Do not impose additional
 legal or technical barriers to exercising those rights.
 
-Supply matching Corresponding Source with the copy or give recipients a
-prominent, working link to download it free of charge. Keep the link
-working for as long as you offer that version. Before ending access,
-supply the source to eligible recipients who relied on the link. You may
-charge for copies, hosting, support and services.
+Supply matching Corresponding Source with each copy or give recipients
+a prominent, working link to download it free of charge. You may charge
+for copies, hosting, support and services.
+
+If you rely on a link, keep it working while you offer that version
+without bundled source and for three years after you last distribute
+such a copy. If you withdraw the offer later, the three years run from
+withdrawal. Once you stop offering such copies, you may end access
+sooner if you have supplied matching source directly to every eligible
+recipient of such a copy.
+
+You may use a third-party archive or redirect the original link to an
+equivalent free download. You remain responsible for access. Keeping
+the link available for the full period requires no identification or
+tracking of recipients. Section 8(d) addresses temporary outages.
 
 4. Remote interaction
 
@@ -72,7 +82,8 @@ who interacts with it remotely over a network free access to the
 Corresponding Source of the version they actually use. Display a clear,
 working download link in the normal interface or announce an equally
 accessible source command. Keep the offer current throughout deployment,
-including when different users receive different versions.
+including when different users receive different versions. Section 8(d)
+addresses temporary outages.
 
 Private changes alone trigger no source duty. Remote interaction alone
 does not distribute a copy. You need not disclose unrelated server
@@ -99,9 +110,10 @@ the following conditions hold.
      training, post-training or commissioning a general-purpose or
      foundation AI model using publicly available third-party works,
      directly or through base models or synthetic data.
-  2) The group engages in either practice below for that model, its
-     family or its successors. A model family includes related versions
-     of a common base model, including renamed and fine-tuned versions.
+  2) The group engages in a practice in Section 5(a) or 5(b) for that
+     model, its family or its successors. A model family includes related
+     versions of a common base model, including renamed and fine-tuned
+     versions.
 
 (a) Research restrictions. The group imposes a policy, filter or
 capability limit on a public model that blocks or materially degrades
@@ -113,25 +125,46 @@ reduces the ability to complete a class of research tasks reliably under
 comparable conditions. An isolated failure or ordinary variation in
 model performance is insufficient.
 
-(b) Selective access. The group offers a frontier general-purpose model
-or capability tier externally by invitation, discretionary vetting,
-government selection or exclusive partnership while withholding
-substantially equivalent capabilities from the public on Public Terms.
-A model or tier is frontier if, at the time of the conduct, it performs
-among the leading general-purpose systems across a broad range of tasks
-or materially advances their best demonstrated capability in the area
-withheld. Capabilities are substantially equivalent if users can perform
-the same material tasks with comparable reliability and practical
-limits, including context length and tool access where relevant.
+(b) Selective access. The group offers outsiders a general-purpose model
+or capability tier that meets the frontier test below. It limits access
+by invitation, discretionary vetting, government selection or exclusive
+partnership while withholding substantially equivalent capabilities
+from the public on Public Terms.
 
-Assess the models and access conditions at the relevant time. Evidence
-may include published policies, access terms, technical documentation
-or reproducible comparisons using similar inputs, tools and resource
-budgets. A product name, marketing claim or allegation alone does not
-establish exclusion. Section 8(a) governs how an exclusion ends.
+Capabilities are substantially equivalent if users can perform the same
+material tasks with comparable reliability and practical limits,
+including context length and tool access where relevant.
 
-An officer, director, employee, contractor or agent is excluded by that
-relationship only when acting for the group. A third-party host,
+Compare the model or tier with leading general-purpose systems available
+on Public Terms at the time of the conduct. A model or tier qualifies as
+frontier if it meets either of these tests on representative tasks.
+
+  1) It matches or exceeds the best reliably documented public results,
+     allowing for measurement uncertainty, in at least two distinct
+     classes of tasks.
+  2) It materially outperforms the best documented public alternative in
+     the withheld capability beyond ordinary test variation.
+
+Tests of the same underlying skill count as one class. Comparisons must
+identify the versions, dates, tasks, metrics, relevant settings and
+measurement uncertainty. Use comparable tools and resource budgets and
+account for credible contrary results.
+
+(c) Evidence. Assess each condition in Section 5 separately. Research
+restrictions under Section 5(a) require no frontier comparison. Dated
+policies, access terms and technical records can show which restrictions
+or access conditions applied. Where direct testing is unavailable, an
+auditable evaluation by a party with access may establish performance
+under Section 5(b) using the same criteria. This license requires no
+disclosure of private models.
+
+A label, invitation, unverified claim or lack of public test access
+alone cannot establish frontier status. Without evidence supporting at
+least one performance test, frontier status remains unproven. Section
+8(a) governs when an established exclusion ends.
+
+(d) Scope. An officer, director, employee, contractor or agent is excluded
+by that relationship only when acting for the group. A third-party host,
 marketplace or cloud distributor is excluded by its role only to the
 extent it hosts, fine-tunes, evaluates, operates or commercially
 distributes the triggering model or service for an Excluded Party, or
@@ -210,8 +243,8 @@ use. A non-excluded user dealing in good faith is protected against
 breach of this supply rule until the user knows of the exclusion, gets
 written notice of it or the exclusion is publicly documented. Such a
 notice or public record must identify the party, the triggering conduct
-and supporting evidence. It does not itself establish exclusion or give
-the recipient any rights.
+and evidence supporting each applicable condition under Section 5(c).
+It does not itself establish exclusion or give the recipient any rights.
 
 (d) Common access. The supply rule permits public hosting alone. It also
 permits a common source offer and download under Section 3 or 4 even if
@@ -224,10 +257,24 @@ pass to that party by this route.
 Protected Material to any AI service for the user's own non-excluded
 purposes within the limits below. Under this exception any provider,
 including an Excluded Party, may process it solely for that user to
-run inference within the session, cache prompts temporarily within that
-session and keep security and abuse logs only as required by law. The
-provider must delete its session copies when the session ends and keep
-any required logs only as long as legally required.
+run inference and temporarily cache prompts during the session.
+
+A session begins with the user's first submission of Protected Material
+for a task. It ends at the earliest of the following events.
+
+  1) The user ends or deletes the session or the provider closes it.
+  2) Two hours pass since the session began or the user last gave a
+     substantive instruction for that task, whichever is later.
+  3) Twenty-four hours pass from the first submission.
+
+Background activity, automated messages, reconnection and changes of
+identifier cannot extend or restart these limits. At session end the
+provider must stop processing and delete all copies of Protected Material
+held under this exception, including copies in histories, caches and
+backups. Only security and abuse logs required by law may be kept, to
+the extent and for the period legally required. A new session requires
+a fresh submission directed by the user. The provider may not carry
+material over from an earlier session.
 
 This limited exchange, including returning results to that user, is
 exempt from Section 3, the redistribution duties in Section 7(b) and
@@ -261,15 +308,15 @@ only for its role is cleared after 30 consecutive days without the
 covered activity or when its principal completes remediation, whichever
 comes first. Assess each principal separately.
 
-(b) Breach. A breach ends your permissions for the affected Work from
-each affected rights holder. For an unintentional breach committed while
-non-excluded, each holder's grant resumes automatically if you fully cure
-before receiving written notice from that holder or its authorized agent,
-or within 30 days of first receiving such notice. The notice must identify
-the Work and the breach in enough detail to permit correction. Repeated
-notices from the same holder about the same breach do not restart the
-period. In other cases, reinstatement requires that holder's written
-consent.
+(b) Breach. Subject to Section 8(d), a breach ends your permissions for
+the affected Work from each affected rights holder. If you were
+non-excluded when you committed an unintentional breach, each holder's
+grant resumes automatically upon full cure before you receive written
+notice from that holder or its authorized agent, or within 30 days of
+first receiving such notice. The notice must identify the Work and the
+breach in enough detail to permit correction. Repeated notices from the
+same holder about the same breach do not restart the period. In other
+cases, reinstatement requires that holder's written consent.
 
 To cure, stop the violation and correct its effects where reasonably
 possible, including restoring notices and supplying missing source to
@@ -282,6 +329,26 @@ for future uses only to the extent they have not separately terminated
 for breach. Reinstatement for breach cannot lift an exclusion. Neither
 process excuses past violations. Compliant downstream recipients keep
 their own permissions.
+
+(d) Temporary source outages. If a previously working source offer under
+Section 3 or 4 unexpectedly fails, the outage alone does not constitute
+a breach for up to 72 hours from its start. You may continue distribution
+and operation during that period. To qualify, promptly begin and pursue
+repairs or arrange an equivalent free download once you know or reasonably
+should know of the outage. Make any replacement easy to find through
+the original link or the normal source interface, as applicable.
+
+This protection does not cover an offer missing from the start, a
+different version's source, deliberate withdrawal or evasion. A brief
+recovery during the same incident does not restart the clock. If access
+is still unavailable at the deadline, the breach begins then, without
+retroactive effect. Section 8(b) applies from that point.
+
+Extend the affected source offer by the duration of the outage. If the
+offer would have ended during the outage, provide that extra time from
+restoration. Direct supply under Section 3 still permits early closure
+of that distribution offer. This exception does not lift an exclusion
+or excuse any other breach.
 
 9. Version, severability and disclaimer
 

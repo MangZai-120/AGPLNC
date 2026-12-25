@@ -1,8 +1,8 @@
-# AGPLNC 1.0 · Draft 2
+# AGPLNC 1.0 · Draft 3
 
 **Network Source Sharing and No Capture License**
 
-[Read Draft 2](LICENSE) · [Adoption guide and examples](ADOPTION.md) · [Draft 1 archive](versions/1.0-draft.1/LICENSE)
+[Read Draft 3](LICENSE) · [Adoption guide and examples](ADOPTION.md) · [Earlier drafts](#earlier-drafts)
 
 You can sell software and charge for hosting under AGPLNC. If you distribute
 a copy, give recipients the source for that version. If you run a modified
@@ -21,33 +21,33 @@ use, public pricing and usage quotas alone do not trigger exclusion.
 | Activity | What to do | Sections |
 | --- | --- | --- |
 | Make private changes | You can keep them private if you neither distribute copies nor let others interact remotely with the modified version. | 3–4 |
-| Ship a binary | Include the draft and notices, identify changes and dates, and supply matching source under the same draft. | 1, 3 |
+| Ship a binary | Include the draft and notices, identify changes and dates, and bundle matching source or provide a free download. | 1, 3 |
 | Host a modified service | Show users a working source link or announce a source command. Update it with each deployment. | 4 |
 | Serve a mixed audience | A common source link is allowed even if an excluded user follows it. A custom export for that party falls outside this exception. | 4, 7(d) |
 | Redistribute training material | Preserve notices, identify covered parts and pass on the applicable terms. Training alone creates no obligation to publish weights. | 7(a)–(c) |
 | Use a hosted AI assistant | Check how the provider handles session copies, logs, evaluation and training before relying on the independent-user exception. | 7(e) |
 
-## Changes since Draft 1
+## Changes since Draft 2
 
-- Section 5 gives criteria for comparing research restrictions, frontier
-  capabilities and public access, with examples of evidence.
-- Sections 4 and 7 distinguish a shared source link from a delivery
-  arranged for an excluded party. They also explain what happens to
-  notices during data processing and which parts of an output are covered.
-- Section 8 separates two remedies. A non-excluded user who fully corrects
-  an unintentional breach before notice regains permission immediately.
-  A group ending an exclusion must sustain a publicly verifiable remedy
-  for 30 consecutive days.
-
-[Draft 1](versions/1.0-draft.1/LICENSE) remains available with its
-[original guide](https://github.com/MangZai-120/AGPLNC/blob/7d91bf9ee1d05e8ed62d8facc41e35abc9ec3a6f/ADOPTION.md).
-Projects must adopt Draft 2 separately. Earlier grants remain in effect
-on their own terms.
+- **Anonymous downloads.** Section 3 lets you avoid tracking recipients.
+  If you rely on a link, keep it working for three years after you stop
+  both offering and distributing that version without bundled source.
+  Direct delivery to all eligible recipients can shorten this period.
+- **Source outages.** If a working download unexpectedly fails, Section
+  8(d) lets you continue distribution and hosting for up to 72 hours
+  during repairs. Act promptly and make up the lost time. This rule
+  cannot excuse a missing source offer at launch.
+- **Evidence of selective access.** Section 5 gives two ways to establish
+  frontier performance. An auditable evaluation can support a comparison
+  even when the public cannot test a restricted model directly.
+- **AI sessions.** The Section 7(e) exception ends when the session closes,
+  after two hours without a substantive user instruction or at 24 hours
+  total, whichever comes first. Automated activity cannot extend it.
 
 ## Status and scope
 
 This independent **source-available** proposal uses the custom identifier
-`LicenseRef-AGPLNC-1.0-draft.2`. The exclusions conflict with
+`LicenseRef-AGPLNC-1.0-draft.3`. The exclusions conflict with
 [section 5 of the Open Source Definition](https://opensource.org/osd).
 AGPLNC has no OSI approval or GNU endorsement. The [license text](LICENSE)
 governs over this summary and the adoption guide.
@@ -59,11 +59,19 @@ Each license stands on its own. Do not append these exclusions to GNU
 AGPL code or assume compatibility. Check contributor permissions and
 dependency terms before adoption.
 
+## Earlier drafts
+
+Each draft requires separate adoption. Earlier grants remain in effect
+on their own terms.
+
+- [Draft 2 license](versions/1.0-draft.2/LICENSE) · [Original adoption guide](https://github.com/MangZai-120/AGPLNC/blob/6f48162790c3682bf74167b37932934f34d98793/ADOPTION.md)
+- [Draft 1 license](versions/1.0-draft.1/LICENSE) · [Original adoption guide](https://github.com/MangZai-120/AGPLNC/blob/7d91bf9ee1d05e8ed62d8facc41e35abc9ec3a6f/ADOPTION.md)
+
 ## Review the draft
 
 Please [open an issue](https://github.com/MangZai-120/AGPLNC/issues)
 with the section number, a concrete scenario and the result you expect.
-Questions about enforceability, source boundaries and evidence of remediation
-are especially welcome.
+Examples involving source availability, session limits and model
+comparisons are especially welcome.
 
 Draft maintained by Jack “Pilot” Cooper.
