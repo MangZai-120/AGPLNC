@@ -1,0 +1,202 @@
+AGPLNC 1.0 Draft 1
+Network Source Sharing and No Capture License
+SPDX-License-Identifier: LicenseRef-AGPLNC-1.0-draft.1
+
+License text copyright (c) 2026 Jack “Pilot” Cooper
+
+Permission to reproduce this license text unchanged, including for use
+with other projects, is granted to everyone. Keep the text attribution
+above. Identify the project's copyright holders separately. This is an
+independent source-available license. It is neither the GNU Affero General
+Public License nor a release of the Free Software Foundation.
+
+1. Scope and definitions
+
+This draft governs only material that a rights holder explicitly places
+under this exact version. "Work" means that material. "You" means the
+person or entity exercising rights under this license. "Covered Software"
+means the Work, substantial portions of it and modifications or combined
+works based on it to the extent they require permission under copyright.
+Independent programs, separate works on the same medium and assets under
+separate licenses retain their own terms. Using a program over a network
+does not, by itself, make the client a modification of the program.
+
+"Corresponding Source" means the preferred form for editing the exact
+version in question. It includes modifications, interface definitions,
+build and installation scripts, dependency versions and instructions
+needed to generate, install, run and modify that version. General-purpose
+tools, standard system libraries and unmodified dependencies readily
+available elsewhere may be identified with retrieval instructions.
+Replace credentials, personal data and deployment secrets with documented
+placeholders. Do not omit code needed to run the software.
+
+2. Grant
+
+Subject to this license, each rights holder grants you a worldwide,
+royalty-free, non-exclusive license for the term of its rights to use,
+run, study, copy, modify, combine, publish, distribute and sell Covered
+Software, including for commercial purposes. Each contributor grants the
+same permission under patent claims it can license that are necessarily
+infringed by its contribution alone or in the version it contributed to.
+No trademark rights are granted. No permission is required under this
+license for acts independently permitted by mandatory law.
+
+Sections 5 through 8 qualify this grant. Except for the limited processing
+in Section 7, an Excluded Party receives no rights under this license.
+Separate written permission from the relevant rights holders is possible.
+
+3. Distribution
+
+When giving another person a copy of Covered Software, retain applicable
+copyright, authorship, rights-management and warranty notices, include
+this complete license and identifier, and identify material changes and
+their dates. License the entire covered version to recipients under this
+same draft. Recipients obtain rights directly from the rights holders.
+Do not impose additional legal or technical barriers to these rights.
+
+Supply Corresponding Source with the copy or give recipients a conspicuous,
+working link to download it free of charge for as long as you offer the
+copy. If you end download access, first supply the source to recipients
+who relied on the link. The source must match the distributed version.
+You may charge for copies, hosting, support and services.
+
+4. Remote interaction
+
+If you operate a modified version of Covered Software for remote users,
+offer every user interacting with it over a network free access to its
+Corresponding Source while that version is in service. Provide a clear,
+working download link in the interface normally used to interact with
+the service, or an equally accessible source command. Maintain the offer
+when you update the service. A link to an unmodified upstream version
+does not satisfy this duty if your running version differs.
+
+Private modifications alone do not trigger Sections 3 or 4. A source
+offer need not disclose unrelated server software. Making source
+available to satisfy these sections does not confer rights on an
+Excluded Party.
+
+5. No Capture
+
+A Controlled Group includes an entity, its predecessors, successors,
+assignors and assigns, entities under common control, entities controlling
+or controlled by it, coordinating joint ventures and funded proxies.
+Control means majority voting power or power to direct management or
+policy. Public Terms are published, non-discriminatory conditions that
+people can meet in practice.
+
+An entity is an Excluded Party if its Controlled Group trains, post-trains
+or commissions a general-purpose or foundation AI model using publicly
+available third-party works, directly or through base models or synthetic
+data, and engages in either practice below for that model, its family or
+its successors, subject to Section 6.
+
+(a) The group blocks or materially degrades lawful scientific, software,
+defensive security or AI research in a public model while keeping an
+internal or privileged model free of that restriction. This includes
+policy filters, classifiers and capability limits affecting pretraining,
+architectures, tokenizers, optimizers or scaling research.
+
+(b) The group offers a frontier general-purpose model or capability tier
+externally by invitation, discretionary vetting, government selection or
+exclusive partnership while withholding substantially equivalent
+capabilities from the public on Public Terms.
+
+Officers, directors, employees, contractors and agents are covered only
+when acting for such a group. A third-party host, marketplace or cloud
+distributor is covered only to the extent it hosts, fine-tunes, evaluates,
+operates or commercially distributes the triggering model or service for
+an Excluded Party, or supplies training or evaluation data for it.
+Unrelated products, other customers and unrelated teams are outside
+that exclusion.
+
+6. Exceptions
+
+Publicly releasing unrestricted weights of the uncapped or gated model,
+or a substantially equivalent model, for public use and research removes
+that model as a trigger. None of the following alone triggers exclusion.
+
+(a) Narrow safeguards strictly directed at unlawful activity, child sexual
+abuse material, non-consensual intimate imagery, chemical, biological,
+radiological or nuclear weapons, unauthorized active cyberattacks or
+malware, provided they do not disguise conduct described in Section 5.
+
+(b) Compliance with binding law, mandatory sanctions or export controls.
+
+(c) One non-commercial preview, red-team or rollout period per model
+family, up to 90 consecutive days from first external access, followed
+by general availability, open weights or permanent withdrawal. Renaming
+or relaunching a model does not restart that period.
+
+(d) Pricing and usage quotas on Public Terms, or objective capacity
+waitlists.
+
+(e) For Section 5(b) only, strictly internal models, non-commercial
+academic checkpoints for peer review up to 180 days before publication,
+single-client specialist models trained predominantly on that client's
+proprietary data, or narrow single-domain defensive cybersecurity or
+biological vetting programs, provided the group's general-purpose
+frontier models remain available on Public Terms.
+
+7. Data use and independent users
+
+For Sections 5 through 8, protected material includes Covered Software
+and any datasets, synthetic training corpora, benchmarks or fine-tuned
+weights incorporating or derived from it, to the extent rights can be
+reserved. Independent third-party material and unrelated end-user
+applications in ordinary commerce are outside this definition.
+Preserve the applicable notices and these restrictions when distributing
+such material. The software source duties apply to Covered Software.
+
+To the extent permitted by law, rights holders expressly reserve all
+text and data mining rights, including under Article 4(3) of EU Directive
+2019/790, and license them only to non-excluded users. No copyright,
+patent, database or other rights are granted to Excluded Parties or to
+systems acting for them to access, scrape, copy, ingest, train, post-train,
+reinforce, distill, evaluate, benchmark, generate synthetic data from,
+adapt, distribute or otherwise use protected material.
+
+Do not transfer, sublicense, sell, curate or knowingly supply protected
+material for an Excluded Party's use. Public hosting alone is permitted.
+A non-excluded user dealing in good faith with a party not publicly
+identified as excluded does not violate this rule without actual
+knowledge or written notice of the exclusion.
+
+Despite the above, independent non-excluded users may send protected
+material to any AI service for their own non-excluded purposes. Under
+this exception the service may perform only session-bound inference,
+temporary prompt caching and legally required security and abuse logging
+strictly for that user. Temporary token caches need not contain notices.
+This exception gives no permission for training, evaluation, unrelated
+reuse or retention beyond that scope, regardless of service terms.
+
+8. Exclusion, termination and restoration
+
+Exclusion takes effect immediately for future and continuing uses of
+all copies, including previously acquired copies. Earlier compliant acts
+remain lawful under this license. The group, including newly formed
+members, remains excluded until all triggering conduct has been publicly
+and verifiably remedied for 30 consecutive days. Recurrence restarts the
+period. An intermediary covered only through its service is cleared
+after 30 consecutive days without the covered activity or when its
+principal completes remediation, whichever comes first.
+
+Permission resumes automatically for future use when exclusion ends.
+This does not excuse earlier violations or reverse termination for an
+unremedied breach. A breach of this license terminates the breaching
+party's rights. A non-excluded party that corrects an unintentional
+breach within 30 days of written notice is automatically reinstated.
+Otherwise reinstatement requires the affected rights holders' written
+consent. Compliant downstream recipients retain their rights.
+
+9. Version, severability and disclaimer
+
+Later drafts and final versions require separate adoption. If a provision
+cannot be enforced, the rest continues to the extent permitted by law.
+Exclusions continue to the fullest lawful extent.
+
+To the fullest extent permitted by law, the Work is supplied as is,
+without warranties, including merchantability, fitness for a particular
+purpose and non-infringement. Rights holders and contributors disclaim
+liability for losses, damages or claims arising from the Work or its use,
+including loss of data, profits or service. Mandatory legal protections
+remain in effect.
