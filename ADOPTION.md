@@ -1,6 +1,6 @@
-# Adopting AGPLNC 1.0 Draft 3
+# Adopting AGPLNC 1.0
 
-Read the [full draft](LICENSE) and get legal advice for your project
+Read the [full license](LICENSE) and get legal advice for your project
 before changing its license. This guide illustrates the terms. It
 cannot determine who owns a contribution or which rights apply to a
 particular model, dataset or jurisdiction.
@@ -10,18 +10,18 @@ particular model, dataset or jurisdiction.
 1. Identify the files you own and the permissions you have for contributions.
    Keep independently licensed material and its notices separate. If rights
    are unclear, leave the existing license in place.
-2. Copy the complete draft into your distribution. Keep the attribution for
-   the license text. Use a separate project copyright line for your work.
-   Pin the draft to your release. A link to a moving branch can change
-   after you ship.
-3. State exactly which files and revisions use the draft. Record excluded
+2. Include an unchanged copy of the [version 1.0 license](https://github.com/MangZai-120/AGPLNC/blob/v1.0/LICENSE)
+   in your distribution. Keep the attribution for the license text. Use
+   a separate project copyright line for your work.
+3. State exactly which files and revisions use AGPLNC. Record excluded
    content such as artwork, documentation, dependencies and data.
 4. Provide matching source. Build from the recipient's download in a clean
    environment and check that the instructions identify all dependencies.
    Repeat the download check after each deployment.
-5. Preserve earlier grants. Moving from [Draft 1](versions/1.0-draft.1/LICENSE)
-   or [Draft 2](versions/1.0-draft.2/LICENSE) requires authority to license
-   the relevant work under Draft 3. Changing a label cannot grant it.
+5. Preserve earlier grants. Moving from [Draft 1](versions/1.0-draft.1/LICENSE),
+   [Draft 2](versions/1.0-draft.2/LICENSE) or [Draft 3](versions/1.0-draft.3/LICENSE)
+   requires authority to license the relevant work under version 1.0.
+   Changing a label cannot grant it.
 
 ## Example project notice
 
@@ -29,10 +29,10 @@ Replace the placeholders and adjust the scope to match your repository.
 
 ```text
 Copyright (c) <year> <project copyright holder>
-SPDX-License-Identifier: LicenseRef-AGPLNC-1.0-draft.3
+SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
 
 The original software in src/ at revision <commit> is licensed under
-AGPLNC 1.0 Draft 3. See LICENSE for the complete terms.
+AGPLNC 1.0. See LICENSE for the complete terms.
 See THIRD-PARTY.md for separately licensed components and assets.
 Corresponding Source: <stable URL for this exact revision>
 ```
@@ -42,7 +42,7 @@ accept custom identifiers. Do not label the project AGPL-3.0-or-later.
 
 ## Distributing a build or running a server
 
-**A paid or anonymous download.** Include the draft, notices and a
+**A paid or anonymous download.** Include the license, notices and a
 dated summary of material changes. Bundling matching source with every
 copy satisfies the source requirement in Section 3 without a continuing
 download obligation.
@@ -135,7 +135,7 @@ covered source file alongside independent records. Keep the attribution,
 license identifier and other rights information through ingestion. Where
 the new format cannot carry them and law permits, use an accompanying
 record that maps each covered item to its notices. Send it with the data,
-include the complete draft and identify the covered parts. Section 3
+include the complete license and identify the covered parts. Section 3
 still applies to the embedded software. Section 7 does not bring the
 independent records under this license.
 
@@ -169,7 +169,7 @@ For online material, review how your host communicates mining reservations
 in machine-readable form under [Article 4(3) of Directive (EU) 2019/790](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32019L0790).
 Do not assume a license file alone implements that reservation everywhere.
 Article 3 addresses a separate research exception. The notice duties in
-Section 7(b) apply under the draft. Statutory rules such as
+Section 7(b) apply under this license. Statutory rules such as
 [17 U.S.C. § 1202](https://www.law.cornell.edu/uscode/text/17/1202)
 have their own requirements.
 

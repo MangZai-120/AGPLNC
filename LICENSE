@@ -1,6 +1,6 @@
-AGPLNC 1.0 Draft 3
+AGPLNC 1.0
 Network Source Sharing and No Capture License
-SPDX-License-Identifier: LicenseRef-AGPLNC-1.0-draft.3
+SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
 
 License text copyright (c) 2026 Jack “Pilot” Cooper
 
@@ -13,7 +13,7 @@ General Public License and carries no Free Software Foundation endorsement.
 1. Scope and definitions
 
 "Work" means the material a rights holder expressly places under this
-exact draft. "You" means the person or entity exercising these rights.
+exact version. "You" means the person or entity exercising these rights.
 "Covered Software" means the Work, substantial portions of it and any
 modification or combined work based on it to the extent that creating
 or distributing it requires copyright permission for the Work. A
@@ -55,9 +55,9 @@ permission for their material.
 When you give another person or entity a copy of Covered Software,
 include this complete license and identifier, preserve the notices in
 Section 7(b) and identify material changes and their dates. License the
-entire covered version under this same draft. Eligible recipients get
-their rights directly from the rights holders. Do not impose additional
-legal or technical barriers to exercising those rights.
+entire covered version under this same version of AGPLNC. Eligible
+recipients get their rights directly from the rights holders. Do not
+impose additional legal or technical barriers to exercising those rights.
 
 Supply matching Corresponding Source with each copy or give recipients
 a prominent, working link to download it free of charge. You may charge
@@ -225,13 +225,13 @@ When distributing Protected Material or granting an otherwise permitted
 sublicense, include this complete license and identifier, identify the
 covered parts and pass on Sections 5 through 8 for those parts. Sections
 3 and 4 apply only to Covered Software, including software embedded in a
-dataset. This draft does not require publication of a dataset, training
+dataset. This license does not require publication of a dataset, training
 pipeline or weights merely because the Work was used in training.
 
 (c) Mining and supply. To the extent permitted by law, rights holders
 expressly reserve text and data mining rights, including under Article
 4(3) of EU Directive 2019/790, and license them to non-excluded users
-subject to this draft. Except as provided in Section 7(e), no copyright,
+subject to this license. Except as provided in Section 7(e), no copyright,
 patent, database or other rights are granted to Excluded Parties or
 systems acting for them to access, scrape, copy, ingest, train, post-train,
 reinforce, distill, evaluate, benchmark, generate synthetic data from,
@@ -293,7 +293,7 @@ This protection does not extend the provider's permission.
 8. Exclusion, termination and restoration
 
 (a) Exclusion. When Section 5 applies, exclusion takes effect immediately
-for future and continuing uses of all copies under this draft, including
+for future and continuing uses of all copies under this license, including
 copies already held. Earlier compliant acts remain unaffected. Exclusion
 does not depend on notice or listing. Section 7(e) remains available
 within its limits.
@@ -352,10 +352,10 @@ or excuse any other breach.
 
 9. Version, severability and disclaimer
 
-Later drafts and final versions require separate adoption. This draft
-does not revoke grants under any other version. If a provision cannot
-be enforced, the rest continues to the extent permitted by law.
-Exclusions continue to the fullest lawful extent.
+Each later version, whether preliminary or final, requires separate
+adoption. This license does not revoke grants under any other version.
+If a provision cannot be enforced, the rest continues to the extent
+permitted by law. Exclusions continue to the fullest lawful extent.
 
 To the fullest extent permitted by law, the Work is supplied as is,
 without warranties, including merchantability, fitness for a particular
